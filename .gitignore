@@ -1,0 +1,7 @@
+__pycache__/
+tencent/
+data/
+.venv/
+*.zip
+demo_*
+ak_*
